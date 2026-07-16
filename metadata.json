@@ -1,0 +1,6 @@
+{
+  "name": "TokVexa",
+  "description": "A premium, lightning-fast TikTok video and MP3 audio downloader without watermark, equipped with a comprehensive Google Search Console (GSC) optimization and dynamic indexing verification suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

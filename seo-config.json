@@ -1,0 +1,46 @@
+{
+  "title": "TokVexa - TikTok Without Watermark Video Downloader",
+  "description": "Download TikTok videos without watermark in HD quality for free. Fast, unlimited, and high-speed MP4 video & MP3 audio extractor on TokVexa.",
+  "keywords": "tiktok downloader, download tiktok without watermark, tokvexa, tiktok video downloader, tiktok to mp3, tiktok mp4 download, free tiktok downloader hd",
+  "verificationCode": "google1234567890abcdef",
+  "robotsRules": "User-agent: *\nAllow: /\nDisallow: /api/",
+  "sitemapPages": [
+    "/",
+    "/download",
+    "/faq",
+    "/privacy"
+  ],
+  "landingPageContent": {
+    "heroTitle": "TikTok Without Watermark Video Downloader",
+    "heroSubtitle": "Download your favorite TikTok videos in high-definition without watermark. Simply paste the TikTok video link, choose MP4 or MP3, and download instantly with TokVexa!",
+    "features": [
+      {
+        "id": "f1",
+        "title": "No Watermark HD MP4",
+        "desc": "Pristine, crystal-clear high-definition MP4 downloads completely free of distracting watermarks."
+      },
+      {
+        "id": "f2",
+        "title": "Direct MP3 Extractor",
+        "desc": "Instantly extract the background audio or original soundtrack from any TikTok video as a high-quality audio file."
+      },
+      {
+        "id": "f3",
+        "title": "Fast & Unlimited Downloads",
+        "desc": "Enjoy rapid servers and unlimited downloads with no subscription fees, sign-ups, or annoying popups."
+      }
+    ],
+    "faq": [
+      {
+        "id": "q1",
+        "q": "Is there any fee to use TokVexa?",
+        "a": "No, TokVexa is a 100% free video downloader. You can download unlimited videos without any watermark and payments."
+      },
+      {
+        "id": "q2",
+        "q": "Can I convert or download the video in MP3 audio format?",
+        "a": "Yes, absolutely! TokVexa parses the TikTok link and allows you to download the original background audio as a high-quality MP3 file separately."
+      }
+    ]
+  }
+}
